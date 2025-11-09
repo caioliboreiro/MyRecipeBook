@@ -17,4 +17,8 @@
       <ProjectReference Include="..\MyRecipeBook.Application\MyRecipeBook.Application.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Compile Remove="Controllers\Salve.cs" />
+    </ItemGroup>
+
 </Project>
